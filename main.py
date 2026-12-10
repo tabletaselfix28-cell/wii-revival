@@ -75,8 +75,8 @@ def browse():
     """
 
 
-@app.route("/flashcade", defaults={"path": ""})
-@app.route("/flashcade/<path:path>")
+@app.route("/wiiflashcade", defaults={"path": ""})
+@app.route("/wiiflashcade/<path:path>")
 def flashcade(path):
     target = FLASHCADE_INTERNAL + "/" + path
 
