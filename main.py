@@ -33,9 +33,9 @@ def search():
         return redirect("/")
 
     return redirect(
-        FROGFIND_BASE + "/search.php?q=" +
-        requests.utils.quote(query)
-    )
+    FROGFIND_BASE + "/?q=" +
+    requests.utils.quote(query)
+)
 
 
 @app.route("/compatibility")
